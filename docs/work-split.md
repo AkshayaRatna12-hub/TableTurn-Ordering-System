@@ -21,4 +21,4 @@
 Marissa's questions 5 to 10 and 12 to 16 are undecided. Our handling of them stays marked as an assumption, pending her confirmation.
 
 ## Workload
-There are 4 members and 5 areas, so Atharva holds Setup and Billing. The team will review this at the end of week 2 and move work if needed.
+There are 4 members and 5 areas, so Atharva currently holds Setup and Billing. Billing and day close is open: if anyone wants to take it, please do. Otherwise Atharva keeps it, and the team will review the workload at the end of week 2.
