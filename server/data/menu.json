@@ -9,6 +9,7 @@
     "plusTax": false,
     "happyHourPrice": 154,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -21,6 +22,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "18%"
   },
   {
@@ -33,6 +35,7 @@
     "plusTax": true,
     "happyHourPrice": 294,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18%"
   },
   {
@@ -45,6 +48,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": "18"
   },
   {
@@ -57,6 +61,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "5%"
   },
   {
@@ -69,6 +74,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -81,6 +87,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "5%"
   },
   {
@@ -93,6 +100,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -105,6 +113,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -117,6 +126,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -129,6 +139,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -141,6 +152,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -153,6 +165,7 @@
     "plusTax": false,
     "happyHourPrice": 294,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -165,6 +178,7 @@
     "plusTax": false,
     "happyHourPrice": 154,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -177,6 +191,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -189,6 +204,7 @@
     "plusTax": false,
     "happyHourPrice": 70,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -201,6 +217,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -213,6 +230,7 @@
     "plusTax": false,
     "happyHourPrice": 154,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -225,6 +243,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "18%"
   },
   {
@@ -237,6 +256,7 @@
     "plusTax": false,
     "happyHourPrice": 154,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18%"
   },
   {
@@ -249,6 +269,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": "18%"
   },
   {
@@ -261,6 +282,7 @@
     "plusTax": false,
     "happyHourPrice": 182,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -271,8 +293,9 @@
     "station": "Bar",
     "price": 140,
     "plusTax": false,
-    "happyHourPrice": null,
+    "happyHourPrice": 100,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -285,6 +308,7 @@
     "plusTax": true,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -297,6 +321,7 @@
     "plusTax": false,
     "happyHourPrice": 266,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -309,6 +334,7 @@
     "plusTax": false,
     "happyHourPrice": 665,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -321,6 +347,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -333,6 +360,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": "5%"
   },
   {
@@ -345,6 +373,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -355,8 +384,9 @@
     "station": "Bar",
     "price": 160,
     "plusTax": false,
-    "happyHourPrice": null,
+    "happyHourPrice": 110,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -369,6 +399,7 @@
     "plusTax": false,
     "happyHourPrice": 154,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -381,6 +412,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -393,6 +425,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -405,6 +438,7 @@
     "plusTax": true,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -417,6 +451,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -429,6 +464,7 @@
     "plusTax": false,
     "happyHourPrice": 252,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -441,6 +477,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -453,6 +490,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -465,6 +503,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18"
   },
   {
@@ -477,6 +516,7 @@
     "plusTax": false,
     "happyHourPrice": 112,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18%"
   },
   {
@@ -489,6 +529,7 @@
     "plusTax": false,
     "happyHourPrice": 112,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -499,8 +540,9 @@
     "station": "Bar",
     "price": 260,
     "plusTax": true,
-    "happyHourPrice": null,
+    "happyHourPrice": 180,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -513,6 +555,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -523,8 +566,9 @@
     "station": "Bar",
     "price": 420,
     "plusTax": false,
-    "happyHourPrice": null,
+    "happyHourPrice": 290,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -537,6 +581,7 @@
     "plusTax": false,
     "happyHourPrice": 168,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -549,6 +594,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "18%"
   },
   {
@@ -561,6 +607,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -573,6 +620,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -585,6 +633,7 @@
     "plusTax": false,
     "happyHourPrice": 693,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -597,6 +646,7 @@
     "plusTax": false,
     "happyHourPrice": 252,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18%"
   },
   {
@@ -609,6 +659,7 @@
     "plusTax": false,
     "happyHourPrice": 322,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -621,6 +672,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -633,6 +685,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -645,6 +698,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18%"
   },
   {
@@ -657,6 +711,7 @@
     "plusTax": false,
     "happyHourPrice": 42,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -669,6 +724,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -681,6 +737,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -693,6 +750,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18"
   },
   {
@@ -705,6 +763,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "5%"
   },
   {
@@ -717,6 +776,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -729,6 +789,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -741,6 +802,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18"
   },
   {
@@ -753,6 +815,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -765,6 +828,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -777,6 +841,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18%"
   },
   {
@@ -789,6 +854,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18"
   },
   {
@@ -801,6 +867,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -813,6 +880,7 @@
     "plusTax": true,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": "18%"
   },
   {
@@ -823,8 +891,9 @@
     "station": "Bar",
     "price": 160,
     "plusTax": false,
-    "happyHourPrice": null,
+    "happyHourPrice": 110,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -835,8 +904,9 @@
     "station": "Bar",
     "price": 990,
     "plusTax": false,
-    "happyHourPrice": null,
+    "happyHourPrice": 690,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -849,6 +919,7 @@
     "plusTax": false,
     "happyHourPrice": 70,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18%"
   },
   {
@@ -861,6 +932,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": "18%"
   },
   {
@@ -871,8 +943,9 @@
     "station": "Bar",
     "price": 380,
     "plusTax": false,
-    "happyHourPrice": null,
+    "happyHourPrice": 270,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -885,6 +958,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18%"
   },
   {
@@ -897,6 +971,7 @@
     "plusTax": false,
     "happyHourPrice": 70,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -909,6 +984,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -921,6 +997,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -933,6 +1010,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -945,6 +1023,7 @@
     "plusTax": false,
     "happyHourPrice": 126,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18%"
   },
   {
@@ -957,6 +1036,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -967,8 +1047,9 @@
     "station": "Bar",
     "price": 260,
     "plusTax": false,
-    "happyHourPrice": null,
+    "happyHourPrice": 180,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -981,6 +1062,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -993,6 +1075,7 @@
     "plusTax": false,
     "happyHourPrice": 140,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -1005,6 +1088,7 @@
     "plusTax": true,
     "happyHourPrice": 112,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -1017,6 +1101,7 @@
     "plusTax": false,
     "happyHourPrice": 84,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -1029,6 +1114,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -1041,6 +1127,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -1053,6 +1140,7 @@
     "plusTax": false,
     "happyHourPrice": 294,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -1065,6 +1153,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18"
   },
   {
@@ -1077,6 +1166,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": "18"
   },
   {
@@ -1089,6 +1179,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "5%"
   },
   {
@@ -1101,6 +1192,7 @@
     "plusTax": false,
     "happyHourPrice": 84,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -1113,6 +1205,7 @@
     "plusTax": false,
     "happyHourPrice": 42,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -1125,6 +1218,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "5%"
   },
   {
@@ -1137,6 +1231,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -1149,6 +1244,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18"
   },
   {
@@ -1161,6 +1257,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -1171,8 +1268,9 @@
     "station": "Bar",
     "price": 300,
     "plusTax": false,
-    "happyHourPrice": null,
+    "happyHourPrice": 210,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -1185,6 +1283,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -1197,6 +1296,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "GST"
   },
   {
@@ -1209,6 +1309,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -1221,6 +1322,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -1233,6 +1335,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -1245,6 +1348,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -1257,6 +1361,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -1269,6 +1374,7 @@
     "plusTax": false,
     "happyHourPrice": 224,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -1281,6 +1387,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18%"
   },
   {
@@ -1293,6 +1400,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -1305,6 +1413,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18"
   },
   {
@@ -1317,6 +1426,7 @@
     "plusTax": false,
     "happyHourPrice": 665,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -1329,6 +1439,7 @@
     "plusTax": false,
     "happyHourPrice": 84,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": null
   },
   {
@@ -1341,6 +1452,7 @@
     "plusTax": false,
     "happyHourPrice": 140,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "GST"
   },
   {
@@ -1353,6 +1465,7 @@
     "plusTax": false,
     "happyHourPrice": 168,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "5%"
   },
   {
@@ -1365,6 +1478,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18%"
   },
   {
@@ -1377,6 +1491,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -1389,6 +1504,7 @@
     "plusTax": false,
     "happyHourPrice": 182,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -1401,6 +1517,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": null
   },
   {
@@ -1413,6 +1530,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "5%"
   },
   {
@@ -1425,6 +1543,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 18,
     "gstInFile": "18"
   },
   {
@@ -1437,6 +1556,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18%"
   },
   {
@@ -1449,6 +1569,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18%"
   },
   {
@@ -1461,6 +1582,7 @@
     "plusTax": false,
     "happyHourPrice": 70,
     "happyHourMarked": true,
+    "gstRate": 18,
     "gstInFile": "18%"
   },
   {
@@ -1473,6 +1595,7 @@
     "plusTax": false,
     "happyHourPrice": null,
     "happyHourMarked": false,
+    "gstRate": 5,
     "gstInFile": "18"
   }
 ]

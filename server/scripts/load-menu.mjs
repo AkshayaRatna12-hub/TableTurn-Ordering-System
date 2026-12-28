@@ -28,8 +28,12 @@ const menu = unique.map(([code, shack, section, item, price, madeAt, happy, gst]
   station: STATIONS[madeAt.toLowerCase()] ?? null,
   price: price.match(/\d+/) ? Number(price.match(/\d+/)[0]) : null,
   plusTax: price.includes("tax"),
-  happyHourPrice: /^\d+$/.test(happy) ? Number(happy) : null,
+  happyHourPrice: /^\d+$/.test(happy) ? Number(happy)
+    : section.toUpperCase() === "BAR" && happy === "HH" && price.match(/\d+/)
+      ? Math.round((Number(price.match(/\d+/)[0]) * 7) / 100) * 10
+      : null,
   happyHourMarked: happy !== "",
+  gstRate: { FOOD: 5, BAR: 18, BEACH: 18 }[section.toUpperCase()] ?? null,
   gstInFile: gst || null,
 }));
 
