@@ -1,6 +1,8 @@
 [
   {
     "code": "SS078",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Virgin Mojito",
@@ -14,6 +16,8 @@
   },
   {
     "code": "SS077",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Virgin Mojito",
@@ -27,6 +31,8 @@
   },
   {
     "code": "SS098",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Gin and Tonic",
@@ -40,6 +46,8 @@
   },
   {
     "code": "SS055",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Pizza Prawn",
@@ -53,6 +61,8 @@
   },
   {
     "code": "SS049",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Pizza Margherita",
@@ -66,6 +76,8 @@
   },
   {
     "code": "SS002",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Goan Fish Curry Rice",
@@ -79,6 +91,8 @@
   },
   {
     "code": "SS021",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Kingfish Thali",
@@ -92,6 +106,8 @@
   },
   {
     "code": "SS088",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Tender Coconut",
@@ -105,6 +121,8 @@
   },
   {
     "code": "SS004",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Prawn Recheado",
@@ -118,6 +136,8 @@
   },
   {
     "code": "SS082",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Fresh Lime Soda",
@@ -131,6 +151,8 @@
   },
   {
     "code": "SS013",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Pork Vindaloo",
@@ -144,6 +166,8 @@
   },
   {
     "code": "SS036",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Tandoori Pomfret",
@@ -157,6 +181,8 @@
   },
   {
     "code": "SS097",
+    "duplicateCode": true,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Gin and Tonic",
@@ -170,6 +196,8 @@
   },
   {
     "code": "SS062",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Kingfisher Strong Pint",
@@ -183,6 +211,8 @@
   },
   {
     "code": "SS113",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "ANJUM",
     "section": "BEACH",
     "name": "Sunbed (half day)",
@@ -196,6 +226,8 @@
   },
   {
     "code": "SS090",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Tender Coconut",
@@ -209,6 +241,8 @@
   },
   {
     "code": "SS058",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Kingfisher Pint",
@@ -222,6 +256,8 @@
   },
   {
     "code": "SS063",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Kingfisher Strong Pint",
@@ -235,6 +271,8 @@
   },
   {
     "code": "SS120",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "MORJIM",
     "section": "BEACH",
     "name": "Umbrella",
@@ -248,6 +286,8 @@
   },
   {
     "code": "SS107",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Cold Coffee",
@@ -261,6 +301,8 @@
   },
   {
     "code": "SS014",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Pork Vindaloo",
@@ -274,6 +316,8 @@
   },
   {
     "code": "SS060",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Kingfisher Strong Pint",
@@ -287,6 +331,8 @@
   },
   {
     "code": "SS089",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Tender Coconut",
@@ -300,6 +346,8 @@
   },
   {
     "code": "SS045",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Masala Fries",
@@ -313,6 +361,8 @@
   },
   {
     "code": "SS074",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Mojito",
@@ -326,6 +376,8 @@
   },
   {
     "code": "SS101",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Sangria Jug",
@@ -339,6 +391,8 @@
   },
   {
     "code": "SS116",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "ANJUM",
     "section": "BEACH",
     "name": "Sunbed (full day)",
@@ -352,6 +406,8 @@
   },
   {
     "code": "SS020",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Kingfish Thali",
@@ -365,6 +421,8 @@
   },
   {
     "code": "SS094",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Old Monk with Coke",
@@ -378,6 +436,8 @@
   },
   {
     "code": "SS064",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Feni Shot",
@@ -391,6 +451,8 @@
   },
   {
     "code": "SS079",
+    "duplicateCode": true,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Virgin Mojito",
@@ -404,6 +466,8 @@
   },
   {
     "code": "SS028",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Fish and Chips",
@@ -417,6 +481,8 @@
   },
   {
     "code": "SS023",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Kingfish Thali",
@@ -430,6 +496,8 @@
   },
   {
     "code": "SS087",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Kokum Cooler",
@@ -443,6 +511,8 @@
   },
   {
     "code": "SS041",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Chicken Tikka",
@@ -456,6 +526,8 @@
   },
   {
     "code": "SS068",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Cashew Feni Cocktail",
@@ -469,6 +541,8 @@
   },
   {
     "code": "SS030",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Fish and Chips",
@@ -482,6 +556,8 @@
   },
   {
     "code": "SS038",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Tandoori Pomfret",
@@ -495,6 +571,8 @@
   },
   {
     "code": "SS053",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Pizza Prawn",
@@ -508,6 +586,8 @@
   },
   {
     "code": "SS086",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Kokum Cooler",
@@ -521,6 +601,8 @@
   },
   {
     "code": "SS065",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Feni Shot",
@@ -534,6 +616,8 @@
   },
   {
     "code": "SS076",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Virgin Mojito",
@@ -547,6 +631,8 @@
   },
   {
     "code": "SS121",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "CALANGUTE",
     "section": "BEACH",
     "name": "Locker",
@@ -560,6 +646,8 @@
   },
   {
     "code": "SS072",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Mojito",
@@ -573,6 +661,8 @@
   },
   {
     "code": "SS057",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Kingfisher Pint",
@@ -586,6 +676,8 @@
   },
   {
     "code": "SS119",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "BAGA",
     "section": "BEACH",
     "name": "Umbrella",
@@ -599,6 +691,8 @@
   },
   {
     "code": "SS122",
+    "duplicateCode": true,
+    "stationPending": true,
     "shack": "BAGA",
     "section": "BEACH",
     "name": "Locker",
@@ -612,6 +706,8 @@
   },
   {
     "code": "SS034",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Paneer Tikka",
@@ -625,6 +721,8 @@
   },
   {
     "code": "SS100",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Sangria Jug",
@@ -638,6 +736,8 @@
   },
   {
     "code": "SS069",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Cashew Feni Cocktail",
@@ -651,6 +751,8 @@
   },
   {
     "code": "SS096",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Gin and Tonic",
@@ -664,6 +766,8 @@
   },
   {
     "code": "SS095",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Gin and Tonic",
@@ -676,7 +780,24 @@
     "gstInFile": "18"
   },
   {
+    "code": "SS079",
+    "duplicateCode": true,
+    "stationPending": false,
+    "shack": "MORJIM",
+    "section": "BAR",
+    "name": "Virgin Mojito",
+    "station": "Bar",
+    "price": 220,
+    "plusTax": false,
+    "happyHourPrice": 154,
+    "happyHourMarked": true,
+    "gstRate": 18,
+    "gstInFile": "18"
+  },
+  {
     "code": "SS026",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Butter Garlic Prawns",
@@ -690,6 +811,8 @@
   },
   {
     "code": "SS033",
+    "duplicateCode": true,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Paneer Tikka",
@@ -703,6 +826,8 @@
   },
   {
     "code": "SS105",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Mineral Water 1 L",
@@ -716,6 +841,8 @@
   },
   {
     "code": "SS048",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Bebinca",
@@ -729,6 +856,8 @@
   },
   {
     "code": "SS039",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Chicken Tikka",
@@ -742,6 +871,8 @@
   },
   {
     "code": "SS032",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Paneer Tikka",
@@ -755,6 +886,8 @@
   },
   {
     "code": "SS011",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Chicken Cafreal",
@@ -768,6 +901,8 @@
   },
   {
     "code": "SS022",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Kingfish Thali",
@@ -781,6 +916,8 @@
   },
   {
     "code": "SS050",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Pizza Margherita",
@@ -794,6 +931,8 @@
   },
   {
     "code": "SS035",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Tandoori Pomfret",
@@ -807,6 +946,8 @@
   },
   {
     "code": "SS118",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "CALANGUTE",
     "section": "BEACH",
     "name": "Umbrella",
@@ -820,6 +961,8 @@
   },
   {
     "code": "SS112",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "BAGA",
     "section": "BEACH",
     "name": "Sunbed (half day)",
@@ -833,6 +976,8 @@
   },
   {
     "code": "SS005",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Prawn Recheado",
@@ -846,6 +991,8 @@
   },
   {
     "code": "SS025",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Butter Garlic Prawns",
@@ -859,6 +1006,8 @@
   },
   {
     "code": "SS123",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "ANJUM",
     "section": "BEACH",
     "name": "Locker",
@@ -872,6 +1021,8 @@
   },
   {
     "code": "SS037",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Tandoori Pomfret",
@@ -885,6 +1036,8 @@
   },
   {
     "code": "SS080",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Fresh Lime Soda",
@@ -898,6 +1051,8 @@
   },
   {
     "code": "SS099",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Sangria Jug",
@@ -911,6 +1066,8 @@
   },
   {
     "code": "SS103",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Mineral Water 1 L",
@@ -924,6 +1081,8 @@
   },
   {
     "code": "SS012",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Chicken Cafreal",
@@ -936,7 +1095,24 @@
     "gstInFile": "18%"
   },
   {
+    "code": "SS122",
+    "duplicateCode": true,
+    "stationPending": true,
+    "shack": "BAGA",
+    "section": "BEACH",
+    "name": "Locker",
+    "station": "Beach",
+    "price": 100,
+    "plusTax": false,
+    "happyHourPrice": null,
+    "happyHourMarked": true,
+    "gstRate": 18,
+    "gstInFile": "5%"
+  },
+  {
     "code": "SS075",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Mojito",
@@ -950,6 +1126,8 @@
   },
   {
     "code": "SS010",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Chicken Cafreal",
@@ -963,6 +1141,8 @@
   },
   {
     "code": "SS104",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Mineral Water 1 L",
@@ -976,6 +1156,8 @@
   },
   {
     "code": "SS008",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Calamari Fry",
@@ -989,6 +1171,8 @@
   },
   {
     "code": "SS108",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Cold Coffee",
@@ -1001,7 +1185,24 @@
     "gstInFile": "18"
   },
   {
+    "code": "SS097",
+    "duplicateCode": true,
+    "stationPending": false,
+    "shack": "ANJUM",
+    "section": "BAR",
+    "name": "Gin and Tonic",
+    "station": "Bar",
+    "price": 420,
+    "plusTax": false,
+    "happyHourPrice": 294,
+    "happyHourMarked": true,
+    "gstRate": 18,
+    "gstInFile": "5%"
+  },
+  {
     "code": "SS001",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Goan Fish Curry Rice",
@@ -1015,6 +1216,8 @@
   },
   {
     "code": "SS109",
+    "duplicateCode": true,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Cold Coffee",
@@ -1028,6 +1231,8 @@
   },
   {
     "code": "SS110",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Cold Coffee",
@@ -1041,6 +1246,8 @@
   },
   {
     "code": "SS093",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Old Monk with Coke",
@@ -1054,6 +1261,8 @@
   },
   {
     "code": "SS024",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Butter Garlic Prawns",
@@ -1067,6 +1276,8 @@
   },
   {
     "code": "SS084",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Kokum Cooler",
@@ -1080,6 +1291,8 @@
   },
   {
     "code": "SS081",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Fresh Lime Soda",
@@ -1093,6 +1306,8 @@
   },
   {
     "code": "SS083",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Fresh Lime Soda",
@@ -1106,6 +1321,8 @@
   },
   {
     "code": "SS017",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Veg Xacuti",
@@ -1119,6 +1336,8 @@
   },
   {
     "code": "SS046",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Bebinca",
@@ -1132,6 +1351,8 @@
   },
   {
     "code": "SS073",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Mojito",
@@ -1145,6 +1366,8 @@
   },
   {
     "code": "SS003",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Goan Fish Curry Rice",
@@ -1158,6 +1381,8 @@
   },
   {
     "code": "SS019",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Veg Xacuti",
@@ -1171,6 +1396,8 @@
   },
   {
     "code": "SS047",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Bebinca",
@@ -1184,6 +1411,8 @@
   },
   {
     "code": "SS066",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Feni Shot",
@@ -1197,6 +1426,8 @@
   },
   {
     "code": "SS106",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Mineral Water 1 L",
@@ -1210,6 +1441,8 @@
   },
   {
     "code": "SS052",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Pizza Margherita",
@@ -1223,6 +1456,8 @@
   },
   {
     "code": "SS111",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "CALANGUTE",
     "section": "BEACH",
     "name": "Sunbed (half day)",
@@ -1236,6 +1471,8 @@
   },
   {
     "code": "SS031",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Fish and Chips",
@@ -1249,6 +1486,8 @@
   },
   {
     "code": "SS085",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Kokum Cooler",
@@ -1262,6 +1501,8 @@
   },
   {
     "code": "SS092",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Old Monk with Coke",
@@ -1275,6 +1516,8 @@
   },
   {
     "code": "SS042",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Chicken Tikka",
@@ -1288,6 +1531,8 @@
   },
   {
     "code": "SS040",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Chicken Tikka",
@@ -1301,6 +1546,8 @@
   },
   {
     "code": "SS016",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Pork Vindaloo",
@@ -1314,6 +1561,8 @@
   },
   {
     "code": "SS029",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Fish and Chips",
@@ -1327,6 +1576,8 @@
   },
   {
     "code": "SS054",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Pizza Prawn",
@@ -1339,7 +1590,24 @@
     "gstInFile": null
   },
   {
+    "code": "SS033",
+    "duplicateCode": true,
+    "stationPending": false,
+    "shack": "BAGA",
+    "section": "FOOD",
+    "name": "Paneer Tikka",
+    "station": "Tandoor",
+    "price": null,
+    "plusTax": false,
+    "happyHourPrice": null,
+    "happyHourMarked": false,
+    "gstRate": 5,
+    "gstInFile": "18%"
+  },
+  {
     "code": "SS027",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Butter Garlic Prawns",
@@ -1353,6 +1621,8 @@
   },
   {
     "code": "SS114",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "MORJIM",
     "section": "BEACH",
     "name": "Sunbed (half day)",
@@ -1366,6 +1636,8 @@
   },
   {
     "code": "SS071",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Cashew Feni Cocktail",
@@ -1379,6 +1651,8 @@
   },
   {
     "code": "SS006",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Calamari Fry",
@@ -1392,6 +1666,8 @@
   },
   {
     "code": "SS070",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "BAR",
     "name": "Cashew Feni Cocktail",
@@ -1405,6 +1681,8 @@
   },
   {
     "code": "SS007",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Calamari Fry",
@@ -1418,6 +1696,8 @@
   },
   {
     "code": "SS102",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Sangria Jug",
@@ -1431,6 +1711,8 @@
   },
   {
     "code": "SS067",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Feni Shot",
@@ -1444,6 +1726,8 @@
   },
   {
     "code": "SS059",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Kingfisher Pint",
@@ -1457,6 +1741,8 @@
   },
   {
     "code": "SS056",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "BAR",
     "name": "Kingfisher Pint",
@@ -1469,7 +1755,24 @@
     "gstInFile": "5%"
   },
   {
+    "code": "SS109",
+    "duplicateCode": true,
+    "stationPending": false,
+    "shack": "ANJUM",
+    "section": "BAR",
+    "name": "Cold Coffee",
+    "station": "Bar",
+    "price": 180,
+    "plusTax": false,
+    "happyHourPrice": 126,
+    "happyHourMarked": true,
+    "gstRate": 18,
+    "gstInFile": "18%"
+  },
+  {
     "code": "SS051",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Pizza Margherita",
@@ -1483,6 +1786,8 @@
   },
   {
     "code": "SS009",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "FOOD",
     "name": "Calamari Fry",
@@ -1496,6 +1801,8 @@
   },
   {
     "code": "SS061",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "BAR",
     "name": "Kingfisher Strong Pint",
@@ -1509,6 +1816,8 @@
   },
   {
     "code": "SS018",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Veg Xacuti",
@@ -1522,6 +1831,8 @@
   },
   {
     "code": "SS043",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "CALANGUTE",
     "section": "FOOD",
     "name": "Masala Fries",
@@ -1535,6 +1846,8 @@
   },
   {
     "code": "SS117",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "MORJIM",
     "section": "BEACH",
     "name": "Sunbed (full day)",
@@ -1548,6 +1861,8 @@
   },
   {
     "code": "SS044",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "BAGA",
     "section": "FOOD",
     "name": "Masala Fries",
@@ -1561,6 +1876,8 @@
   },
   {
     "code": "SS115",
+    "duplicateCode": false,
+    "stationPending": true,
     "shack": "BAGA",
     "section": "BEACH",
     "name": "Sunbed (full day)",
@@ -1574,6 +1891,8 @@
   },
   {
     "code": "SS091",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "MORJIM",
     "section": "BAR",
     "name": "Tender Coconut",
@@ -1587,6 +1906,8 @@
   },
   {
     "code": "SS015",
+    "duplicateCode": false,
+    "stationPending": false,
     "shack": "ANJUM",
     "section": "FOOD",
     "name": "Pork Vindaloo",

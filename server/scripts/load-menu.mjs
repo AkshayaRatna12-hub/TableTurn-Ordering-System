@@ -20,8 +20,10 @@ for (const r of unique) {
   if (!names[key] || names[key] === names[key].toUpperCase()) names[key] = r[3];
 }
 
-const menu = unique.map(([code, shack, section, item, price, madeAt, happy, gst]) => ({
+const menu = rows.map(([code, shack, section, item, price, madeAt, happy, gst]) => ({
   code,
+  duplicateCode: rows.filter((r) => r[0] === code).length > 1,
+  stationPending: ["beach boy", "bea"].includes(madeAt.toLowerCase()),
   shack,
   section: section.toUpperCase(),
   name: names[item.toLowerCase()],
@@ -40,7 +42,7 @@ const menu = unique.map(([code, shack, section, item, price, madeAt, happy, gst]
 mkdirSync("data", { recursive: true });
 writeFileSync("data/menu.json", JSON.stringify(menu, null, 2));
 console.log(`Rows in file: ${rows.length}`);
-console.log(`Exact repeats left out: ${rows.length - unique.length}`);
+console.log(`Rows with a repeated code (flagged): ${menu.filter((m) => m.duplicateCode).length}`);
 console.log(`Items loaded: ${menu.length}`);
 console.log(`No price: ${menu.filter((m) => m.price === null).map((m) => m.code).join(", ")}`);
 console.log(`Unknown station: ${menu.filter((m) => !m.station).length}`);
