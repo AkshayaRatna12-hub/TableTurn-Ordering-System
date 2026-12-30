@@ -1,8 +1,9 @@
-import { menuRouter } from "./menu";
+import { menuRouter, outletRouter } from "./menu";
 import express from "express";
 
 const app = express();
 app.use("/api/v1/menu", menuRouter);
+app.use("/api/v1/outlets", outletRouter);
 const port = Number(process.env.PORT) || 3000;
 
 app.get(["/health", "/api/v1/health"], (_req, res) => {

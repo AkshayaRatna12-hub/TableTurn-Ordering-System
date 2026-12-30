@@ -2,7 +2,7 @@ import { Router } from "express";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
-const menu: { code: string }[] = JSON.parse(
+const menu: { code: string; shack: string }[] = JSON.parse(
   readFileSync(join(__dirname, "..", "data", "menu.json"), "utf8"),
 );
 
@@ -15,4 +15,14 @@ menuRouter.get("/:code", (req, res) => {
     return;
   }
   res.json(item);
+});
+
+export const outletRouter = Router();
+outletRouter.get("/:id/menu", (req, res) => {
+  const items = menu.filter((m) => m.shack === req.params.id.toUpperCase());
+  if (items.length === 0) {
+    res.status(404).json({ error: "not found" });
+    return;
+  }
+  res.json(items);
 });
