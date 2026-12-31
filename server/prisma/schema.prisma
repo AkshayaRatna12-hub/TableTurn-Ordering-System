@@ -1,0 +1,55 @@
+generator client {
+  provider   = "prisma-client-js"
+  engineType = "client"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum OrderStatus {
+  PLACED
+  PREPARING
+  READY
+  SERVED
+}
+
+// One open tab per place is enforced by a partial unique index in the migration.
+model Tab {
+  id        String    @id @default(uuid())
+  companyId String
+  outletId  String
+  place     String
+  openedAt  DateTime  @default(now())
+  closedAt  DateTime?
+  orders    Order[]
+}
+
+model Order {
+  id        String      @id @default(uuid())
+  tabId     String
+  tab       Tab         @relation(fields: [tabId], references: [id])
+  companyId String
+  source    String
+  status    OrderStatus @default(PLACED)
+  createdAt DateTime
+  lines     OrderLine[]
+}
+
+// Money is stored in paise (1 rupee = 100 paise) so totals stay exact.
+model OrderLine {
+  id             String   @id @default(uuid())
+  orderId        String
+  order          Order    @relation(fields: [orderId], references: [id])
+  position       Int
+  code           String
+  name           String
+  station        String
+  quantity       Int
+  unitPricePaise Int
+  happyHour      Boolean
+  gstRate        Int
+  gstPaise       Int
+  orderedAt      DateTime
+}

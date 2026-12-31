@@ -3,6 +3,17 @@ on: [push, pull_request]
 jobs:
   build:
     runs-on: ubuntu-latest
+    services:
+      db:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_PASSWORD: ci-only
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:ci-only@localhost:5432/postgres
     defaults:
       run:
         working-directory: server
@@ -13,3 +24,4 @@ jobs:
           node-version: 22
       - run: npm ci
       - run: npm run build
+      - run: npm test
