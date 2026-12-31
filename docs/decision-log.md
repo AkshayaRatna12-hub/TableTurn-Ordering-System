@@ -7,3 +7,4 @@
 | 3 | Tax handling of Baga Kingfisher Pint (SS057); 168 is a provisional happy hour price | Pending client confirmation |
 | 4 | Shack name is used as the outlet id until outlet tables exist | Pending team confirmation |
 | 5 | Happy hour is applied at billing, by the time the bill is settled | Client instruction, 29 Dec |
+| 6 | For a repeated code, the menu address returns all matching rows | Pending client confirmation |

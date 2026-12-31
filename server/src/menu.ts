@@ -9,12 +9,18 @@ const menu: { code: string; shack: string }[] = JSON.parse(
 export const menuRouter = Router();
 
 menuRouter.get("/:code", (req, res) => {
-  const item = menu.find((m) => m.code === req.params.code.toUpperCase());
-  if (!item) {
+  const code = req.params.code.toUpperCase();
+  const matches = menu.filter((m) => m.code === code);
+  if (matches.length === 0) {
     res.status(404).json({ error: "not found" });
     return;
   }
-  res.json(item);
+  if (matches.length === 1) {
+    res.json(matches[0]);
+    return;
+  }
+  // Repeated code: show every row until the client confirms which is right.
+  res.json({ code, duplicateCode: true, records: matches });
 });
 
 export const outletRouter = Router();
