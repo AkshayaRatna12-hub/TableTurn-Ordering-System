@@ -2,7 +2,7 @@ import { Router } from "express";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
-const menu: { code: string; shack: string }[] = JSON.parse(
+const menu: { code: string; shack: string; section: string; price: number | null; happyHourPrice: number | null }[] = JSON.parse(
   readFileSync(join(__dirname, "..", "data", "menu.json"), "utf8"),
 );
 
@@ -30,5 +30,17 @@ outletRouter.get("/:id/menu", (req, res) => {
     res.status(404).json({ error: "not found" });
     return;
   }
-  res.json(items);
+  // Happy hour is 4.00 to 6.59 pm India time, bar items only.
+  const hour = new Date(Date.now() + 330 * 60_000).getUTCHours();
+  const happyNow = hour >= 16 && hour < 19;
+  // On sale means it has a price. A repeated code is listed once.
+  const onSale = new Map(
+    items
+      .filter((m) => m.price !== null)
+      .map((m) => {
+        const happyHour = happyNow && m.section === "BAR" && m.happyHourPrice !== null;
+        return [m.code, { ...m, priceNow: happyHour ? m.happyHourPrice : m.price, happyHour }];
+      }),
+  );
+  res.json([...onSale.values()]);
 });
